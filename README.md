@@ -139,6 +139,7 @@ Every tool listed below is a concrete instance of that governance architecture: 
 | [VisiCut](https://github.com/t-oster/VisiCut) | Laser cutter toolpath preparation, especially popular in FabLabs and makerspaces. | LGPL-3.0 |
 | [K40 Whisperer](https://github.com/jkramarz/K40-Whisperer) | Control software for the ubiquitous K40 CO₂ laser cutters. | GPL-3.0 |
 | [MeerK40t](https://github.com/meerk40t/meerk40t) | Modern Python-based controller for K40 and other laser cutters. | MIT |
+| [KerfSheet CLI](https://github.com/boyceyanlp-cyber/kerfsheet-cli) | Zero-dependency Node.js CLI for Fusion 360 DXF/SVG line stitching, cut-path/pierce estimation, and 1:1 parametric laser kerf test gauge SVG/DXF generation. | MIT |
 
 ---
 
