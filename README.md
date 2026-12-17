@@ -198,6 +198,7 @@ Every tool listed below is a concrete instance of that governance architecture: 
 
 | Project | Description | License |
 |---------|-------------|---------|
+| [AgentFEM](https://github.com/haoming-luo/agentfem) | Python finite element workflows built on FEniCSx. Includes an editable sheet metal forming example for comparing the part profile under load and after springback. | Apache-2.0 |
 | [CalculiX](http://www.dhondt.de/) | 3D structural FEA solver (CCX) and pre/post-processor (CGX). Abaqus-compatible input format. | GPL-2.0 |
 | [Code_Aster / code_aster](https://code-aster.org/) | Advanced thermo-mechanical FEA solver developed by EDF. Covers structural, thermal, and fatigue analysis. | GPL |
 | [FreeCAD FEM Workbench](https://github.com/FreeCAD/FreeCAD) | Integrated FEA environment within FreeCAD using CalculiX, Elmer, or Z88 as backend solvers. | LGPL-2.1 |
