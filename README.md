@@ -136,6 +136,7 @@ Every tool listed below is a concrete instance of that governance architecture: 
 |---------|-------------|---------|
 | [LightBurn](https://lightburnsoftware.com/) | Widely used laser cutter software (proprietary — included for ecosystem context; FOSS alternatives below serve the same role). | Proprietary |
 | [LaserWeb](https://github.com/LaserWeb/LaserWeb4) | Open-source laser cutter / CNC controller with browser-based interface. Supports Grbl, Smoothieware, Marlin. | GPL-3.0 |
+| [SparkLine Studio](https://github.com/FerX/sparkline-studio) | Draw parts, nest them on a sheet and preview laser cutting and engraving jobs before fabrication. | AGPL-3.0-only |
 | [VisiCut](https://github.com/t-oster/VisiCut) | Laser cutter toolpath preparation, especially popular in FabLabs and makerspaces. | LGPL-3.0 |
 | [K40 Whisperer](https://github.com/jkramarz/K40-Whisperer) | Control software for the ubiquitous K40 CO₂ laser cutters. | GPL-3.0 |
 | [MeerK40t](https://github.com/meerk40t/meerk40t) | Modern Python-based controller for K40 and other laser cutters. | MIT |
