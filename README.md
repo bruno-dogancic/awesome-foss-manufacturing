@@ -87,6 +87,7 @@ Every tool listed below is a concrete instance of that governance architecture: 
 | [ImplicitCAD](https://github.com/Haskell-Things/ImplicitCAD) | Haskell-based programmatic CAD with implicit surface representation. | AGPL-3.0 |
 | [JSCAD (OpenJSCAD)](https://github.com/jscad/OpenJSCAD.org) | JavaScript-based solid modelling, runs in the browser. | MIT |
 | [libfive](https://github.com/libfive/libfive) | Solid modelling kernel using f-rep (functional representation) — fast, GPU-accelerated. | (M/L)GPL |
+| [signage-spec-kit](https://github.com/haloforgesigns-coder/signage-spec-kit) | Python and JavaScript architectural signage specification toolkit with a zero-dependency parametric generator for 1:1 mm DXF/STL/OBJ blade-sign assemblies and viewing-distance letter-height calculators. | MIT |
 
 ### 2D Vector Design
 
