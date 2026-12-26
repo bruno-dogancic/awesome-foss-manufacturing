@@ -139,6 +139,7 @@ Every tool listed below is a concrete instance of that governance architecture: 
 | [VisiCut](https://github.com/t-oster/VisiCut) | Laser cutter toolpath preparation, especially popular in FabLabs and makerspaces. | LGPL-3.0 |
 | [K40 Whisperer](https://github.com/jkramarz/K40-Whisperer) | Control software for the ubiquitous K40 CO₂ laser cutters. | GPL-3.0 |
 | [MeerK40t](https://github.com/meerk40t/meerk40t) | Modern Python-based controller for K40 and other laser cutters. | MIT |
+| [depth-map-preflight-mcp](https://github.com/mazycc/depth-map-preflight-mcp) | Read-only CLI & MCP server for 16-bit laser engraving depth map PNG and watertight STL relief preflight inspection with MOPA/xTool/Glowforge/CNC baselines. | MIT |
 
 ---
 
